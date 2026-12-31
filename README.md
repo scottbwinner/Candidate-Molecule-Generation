@@ -5,6 +5,7 @@ Candidate-Molecule-Generation/
 ├── README.md
 ├── .gitignore
 ├── conftest.py
+├── research-paper.pdf
 │
 ├── data/
 │   ├── zinc250k.csv
